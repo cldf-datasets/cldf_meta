@@ -1,6 +1,45 @@
 {
   "records": [
     {
+      "id": 25004204,
+      "doi": "10.5281/zenodo.25004204",
+      "conceptid": "25004203",
+      "created": "2026-12-09T09:18:56.816759+00:00",
+      "updated": "2026-12-09T09:18:56.944856+00:00",
+      "modified": "2026-12-09T09:18:56.944856+00:00",
+      "title": "CLDF-Meta: A catalogue of CLDF datasets",
+      "description": "",
+      "version": "v0.1",
+      "access_right": "open",
+      "publication_date": "2026-12-09",
+      "creators": [
+        {
+          "name": "Englisch, Johannes",
+          "affiliation": "Max Planck Institute for Evolutionary Anthropology",
+          "orcid": "0000-0002-4746-5070"
+        }
+      ],
+      "files": [
+        {
+          "file_path": "cldf_meta-v0.1.zip",
+          "checksum": "md5:fad8b9ec3a651bf811ba4acf9ff7a445",
+          "url": "https://zenodo.org/api/records/25004204/files/cldf_meta-v0.1.zip/content"
+        }
+      ],
+      "resource_type": "dataset",
+      "conceptdoi": "10.5281/zenodo.25004203",
+      "keywords": [
+        "CLDF",
+        "cldf:Generic",
+        "linguistics"
+      ],
+      "communities": [
+        "clld"
+      ],
+      "git-link": "https://github.com/cldf-datasets/cldf_meta/tree/v0.1",
+      "license": "cc-by-4.0"
+    },
+    {
       "id": 24987544,
       "doi": "10.5281/zenodo.24987544",
       "conceptid": "24987543",
