@@ -13,12 +13,15 @@ record_no,file,reason
 3242122,code.zip,nocldf
 3246393,lingpy/chinese-character-formation-paper-1.0.zip,nocldf
 3374010,cross-lingusitic-chance-resemblances.zip,nocldf
+3521639,bdproto-1.0.zip,nocldf
+3522973,bdproto-1.1.zip,nocldf
 3533555,clics/clics3-v1.0rc1.zip,nocldf
 3540750,clics/clics3-v1.0.zip,nocldf
 3564484,lingpy/sign-language-evolution-paper-v1.0.1.zip,nocldf
 3592064,DMGoldstein/HomerObliqueCase-1.0.0.zip,nocldf
 3610089,supplementary_materials.zip,nocldf
 3624336,anselm_v1.0_coraxml.zip,nocldf
+3633918,segbo-db/segbo-v0.0.0.zip,nocldf
 3634436,pofatu/pofatu-data-v1.0rc1.zip,nocldf
 3667562,autotyp-data-0.1.0.zip,nocldf
 3670127,pofatu/pofatu-data-v1.0.0.zip,nocldf
@@ -29,6 +32,7 @@ record_no,file,reason
 3703079,4_Name_register_of_alpinists.zip,nocldf
 3741771,lingpy/workflow-paper-v1.0.0.zip,nocldf
 3755548,lingpy/word-tree-paper-v1.0.0.zip,nocldf
+3832072,segbo-db/segbo-v1.0.0.zip,nocldf
 3877554,ner_dataset-ocr_degradation.zip,nocldf
 3888238,digling/word-formation-paper-v1.0.3.zip,nocldf
 3889970,digling/word-formation-paper-v1.0.4.zip,nocldf
@@ -95,9 +99,11 @@ record_no,file,reason
 17294928,arcaverborum.A.full.20251008.zip,nocldf
 17294928,arcaverborum.A.corecog.20251008.zip,nocldf
 18668178,lingpy/evobib-v1.11.0.zip,nocldf
+19602410,clld/grammaticon-data-v1.0.zip,nocldf
 21217159,pofatu/pofatu-data-v1.4.zip,nocldf
 22032517,patkaiist/salist-v1.0.2.zip,nocldf
 22172184,page-source.zip,nocldf
+22703116,grammaticon-data-v1.1.zip,nocldf
 22713208,ATLAS_Forschung_WALS_Datensatz_v1_0_2026-09-11.zip,nocldf
 22880451,IE-confidence-architecture.zip,nocldf
 22891176,IE-confidence-architecture.zip,nocldf
@@ -107,3 +113,5 @@ record_no,file,reason
 23031577,page-source.zip,nocldf
 23065430,patkaiist/salist-v1.0.5.zip,nocldf
 23104283,patkaiist/salist-v1.0.6.zip,nocldf
+23564258,lingpy/evobib-v1.12.0.zip,nocldf
+24370200,grammaticon-data-v1.2.zip,nocldf
