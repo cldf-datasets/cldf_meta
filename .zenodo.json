@@ -1,0 +1,13 @@
+{
+    "title": "CLDF-Meta: A catalogue of CLDF datasets",
+    "access_right": "open",
+    "keywords": [
+        "CLDF",
+        "cldf:Generic",
+        "linguistics"
+    ],
+    "upload_type": "dataset",
+    "license": {
+        "id": "CC-BY-4.0"
+    }
+}
