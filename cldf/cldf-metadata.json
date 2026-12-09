@@ -14,20 +14,20 @@
         {
             "rdf:about": "https://github.com/cldf-datasets/cldf_meta",
             "rdf:type": "prov:Entity",
-            "dc:created": "31ec96f",
+            "dc:created": "eddf021",
             "dc:title": "Repository"
         },
         {
             "rdf:about": "https://github.com/glottolog/glottolog",
             "rdf:type": "prov:Entity",
-            "dc:created": "v5.3",
+            "dc:created": "v5.4",
             "dc:title": "Glottolog"
         }
     ],
     "prov:wasGeneratedBy": [
         {
             "dc:title": "python",
-            "dc:description": "3.11.17"
+            "dc:description": "3.11.18"
         },
         {
             "dc:title": "python-packages",
@@ -39,7 +39,7 @@
     "tables": [
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#LanguageTable",
-            "dc:extent": 10050,
+            "dc:extent": 26926,
             "tableSchema": {
                 "columns": [
                     {
@@ -111,7 +111,7 @@
         },
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#ContributionTable",
-            "dc:extent": 1087,
+            "dc:extent": 1146,
             "tableSchema": {
                 "columns": [
                     {
@@ -215,7 +215,7 @@
             "url": "contributions.csv"
         },
         {
-            "dc:extent": 2539,
+            "dc:extent": 2602,
             "tableSchema": {
                 "columns": [
                     {
@@ -284,7 +284,7 @@
             "url": "datasets.csv"
         },
         {
-            "dc:extent": 331778,
+            "dc:extent": 473777,
             "tableSchema": {
                 "columns": [
                     {
