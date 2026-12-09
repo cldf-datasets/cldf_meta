@@ -1,5 +1,7 @@
 # CLDF-Meta: A catalogue of CLDF datasets
 
+[![CLDF validation](https://github.com/cldf-datasets/cldf_meta/workflows/CLDF-validation/badge.svg)](https://github.com/cldf-datasets/cldf_meta/actions?query=workflow%3ACLDF-validation)
+
 ## How to cite
 
 If you use these data please cite
@@ -69,6 +71,7 @@ which means *updatemd* will make four times as many requests to the Zenodo API t
 fetch the same data.  Therefore using an access token is *highly recommended* to
 reduce the number of requests to the server and reduce the likelihood of hitting
 the rate limit.
+
 
 ## CLDF Datasets
 

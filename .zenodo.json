@@ -9,5 +9,10 @@
     "upload_type": "dataset",
     "license": {
         "id": "CC-BY-4.0"
-    }
+    },
+    "creators": [
+        {
+            "name": "Johannes Englisch"
+        }
+    ]
 }
